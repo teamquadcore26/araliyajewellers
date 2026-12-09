@@ -1,0 +1,21 @@
+# Local credentials and service configuration
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# Local tooling and editor output
+node_modules/
+.wrangler/
+.openai/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated local exports
+*.zip

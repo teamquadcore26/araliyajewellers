@@ -1,0 +1,7 @@
+:root{font-family:system-ui,sans-serif;color:#2d2621;background:#f9f5ee}
+body{margin:32px}
+main{max-width:670px;margin:4rem auto;background:#fffdf9;padding:clamp(18px,5vw,42px);border:1px solid #ded2c0}
+label,input{display:block}
+input,button{box-sizing:border-box;padding:10px;margin:9px 0;font:inherit}
+input{width:100%;border:1px solid #8e765b}
+button{background:#f1e1c8;border:1px solid #8e765b;cursor:pointer}
